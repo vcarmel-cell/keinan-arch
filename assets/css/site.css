@@ -126,11 +126,12 @@ a:hover > .go .ic, a:hover .go .ic { transform: translateX(-5px); }
 .lede { font-size: 18px; line-height: 1.7; max-width: 62ch; }
 
 .about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
-.about-fig { margin: 0; border: var(--line); background: var(--paper); }
+.about-fig { margin: 0; }
 .about-fig img { width: 100%; height: auto; }
-.about-fig figcaption { display: grid; grid-template-columns: 1fr 1fr; border-top: var(--line); font-weight: 700; }
-.about-fig figcaption span { padding: 10px 14px; }
-.about-fig figcaption span + span { border-inline-start: var(--line); }
+.about-fig figcaption { position: relative; height: 2.6em; font-weight: 700; }
+.about-fig figcaption span { position: absolute; top: .7em; translate: -50% 0; white-space: nowrap; }
+.about-fig figcaption span:first-child { left: 68.5%; } /* Max, right face */
+.about-fig figcaption span:last-child { left: 27%; }   /* Eli, left face */
 
 .featured { display: grid; grid-template-columns: minmax(280px, 4fr) minmax(0, 8fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
 .feat-head { position: sticky; top: calc(var(--hdr) + 28px); }
